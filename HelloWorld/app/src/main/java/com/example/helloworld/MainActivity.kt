@@ -31,7 +31,7 @@ class MainActivity : ComponentActivity() {
                 // We'll use a Surface for the main content area with a background color.
                 Surface(
                     modifier = Modifier.fillMaxSize(),
-                    color = Color(0xFFC0BDBD) // Light Grey background
+                    color = Color(0xFFFFFFFF) // White background
                 ) {
                     AppContent(onCloseApp = { finishAndRemoveTask() })
                 }
@@ -72,7 +72,7 @@ fun DefaultPreview() {
     HelloWorldTheme {
         Surface(
             modifier = Modifier.fillMaxSize(),
-            color = Color(0xFFC0BDBD) // Grey background
+            color = Color(0xFFFFFFFF) // White background
         ) {
             AppContent(onCloseApp = {})
         }
