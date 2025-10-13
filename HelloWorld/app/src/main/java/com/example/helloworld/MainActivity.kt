@@ -4,8 +4,8 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
@@ -45,9 +45,9 @@ fun AppContent(modifier: Modifier = Modifier, onCloseApp: () -> Unit) {
         modifier = modifier
             .fillMaxSize()
             .padding(16.dp), // Add some padding around the content
-        verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
+        Spacer(modifier = Modifier.weight(1f))
         Text(
             text = "Hello World!",
             style = MaterialTheme.typography.titleLarge,
@@ -55,14 +55,15 @@ fun AppContent(modifier: Modifier = Modifier, onCloseApp: () -> Unit) {
         )
         Button(
             onClick = onCloseApp,
-            modifier = Modifier.padding(top = 24.dp), // Space between Text and Button
+            modifier = Modifier.padding(top = 20.dp), // Space between Text and Button
             colors = ButtonDefaults.buttonColors(
-                containerColor = Color(0xFFCB0505), // Set the button's background/container color to Red
+                containerColor = Color(0xFFEA1E1E), // Set the button's background/container color to Red
                 contentColor = Color.White   // Optionally, set the text color to White for better contrast
             )
         ) {
             Text("Close App")
         }
+        Spacer(modifier = Modifier.weight(1.2f))
     }
 }
 
